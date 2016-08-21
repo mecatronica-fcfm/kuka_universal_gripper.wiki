@@ -25,4 +25,4 @@ Esta plataforma consiste en una caja formada por 5 tablas de madera cortadas por
 ## **2. Unión entre KUKA y Gripper**
 
 ## **3. Mecanismo de agarre**
-    El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm.
+El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm.
