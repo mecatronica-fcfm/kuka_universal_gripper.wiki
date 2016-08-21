@@ -5,9 +5,9 @@
 
 ## **1. Mecanismo de succión y plataforma**
 
-    ### Aspiradora
+    ### i) Aspiradora
 
-    ### Plataforma
+    ### ii) Plataforma
 
     
 ## **2. Unión entre KUKA y Gripper**
