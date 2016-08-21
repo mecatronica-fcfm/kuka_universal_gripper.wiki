@@ -6,8 +6,10 @@
 ## **1. Mecanismo de succión y plataforma**
 
     ### **Aspiradora**
+washu
 
     ### **Plataforma**
+leru
 
     
 ## **2. Unión entre KUKA y Gripper**
