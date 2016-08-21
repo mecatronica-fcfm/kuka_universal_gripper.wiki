@@ -6,12 +6,20 @@
 ## **1. Mecanismo de succión y plataforma**
 
 ### **Aspiradora**
-washu
+    Corresponde a una aspiradora para auto portátil.
+
+Especificaciones:
+* Voltaje: 12V
+* Potencia: 96W
+* Masa: 1.2 Kg
+* Dimensiones: 25.4cm alto x 22.22cm diámetro
+* Manguera flexible de largo 1m.
 
 ### **Plataforma**
-leru
+    La aspiradora está instalada dentro de una plataforma de soporte de madera, la cual está anclada sobre la parte posterior del antebrazo del KUKA. De esta manera, se evitan movimientos innecesarios de la aspiradora al mover el brazo.
+    Esta plataforma consiste en una caja formada por 5 tablas de madera cortadas por una cortadora CNC, y la aspiradora está sujeta en la parte superior por dos cintas de velcro que envuelven toda la caja.
 
-    
 ## **2. Unión entre KUKA y Gripper**
 
 ## **3. Mecanismo de agarre**
+    El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm.
