@@ -18,8 +18,9 @@ Especificaciones:
 * Manguera flexible de largo 1m.
 
 ### **Plataforma**
-    La aspiradora está instalada dentro de una plataforma de soporte de madera, la cual está anclada sobre la parte posterior del antebrazo del KUKA. De esta manera, se evitan movimientos innecesarios de la aspiradora al mover el brazo.
-    Esta plataforma consiste en una caja formada por 5 tablas de madera cortadas por una cortadora CNC, y la aspiradora está sujeta en la parte superior por dos cintas de velcro que envuelven toda la caja.
+La aspiradora está instalada dentro de una plataforma de soporte de madera, la cual está anclada sobre la parte posterior del antebrazo del KUKA. De esta manera, se evitan movimientos innecesarios de la aspiradora al mover el brazo.
+
+Esta plataforma consiste en una caja formada por 5 tablas de madera cortadas por una cortadora CNC, y la aspiradora está sujeta en la parte superior por dos cintas de velcro que envuelven toda la caja.
 
 ## **2. Unión entre KUKA y Gripper**
 
