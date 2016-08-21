@@ -1,2 +1,4 @@
 ## Introducción 
 ## Objetivos 
+
+## Información Adicional 
