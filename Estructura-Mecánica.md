@@ -5,10 +5,10 @@
 
 ## **1. Mecanismo de succión y plataforma**
 
-    ### **Aspiradora**
+### **Aspiradora**
 washu
 
-    ### **Plataforma**
+### **Plataforma**
 leru
 
     
