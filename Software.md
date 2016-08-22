@@ -1,1 +1,1 @@
- 
+ ![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i65.tinypic.com/s5z7nr.jpg)
