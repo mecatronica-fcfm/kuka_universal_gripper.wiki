@@ -10,5 +10,4 @@
 ###Función:
 El montaje eléctrico se encarga de controlar los tiempos de succión/reposo del sistema de agarre.
 
-La aspiradora se conecta a una fuente de voltaje de 12V, cuyo periodo de aspiración es controlado por un programa en Arduino mediante el relé.
-Dirigido por el arduino mediante un relé que controla el paso de corriente de la aspiradora.
+La aspiradora se conecta un relé, quién por acción del arduino, administra el paso de corriente de una fuente de voltaje de 12V hacia la aspiradora, controlando así los periodos de succión del Gripper. (ver imagen)
