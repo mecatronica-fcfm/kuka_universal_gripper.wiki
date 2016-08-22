@@ -1,4 +1,4 @@
-## Introducción 
+## Gripper Universal 
 
 Universal Gripper es un proyecto enmarcado en el curso EI2001-3 "Taller de proyecto: Robótica y Mecatrónica" de la Facultad de Ciencias Físicas y Matemáticas de la Universidad de Chile.
 
