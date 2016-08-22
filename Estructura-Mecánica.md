@@ -8,7 +8,7 @@ El funcionamiento mecánico del agarre de un objeto consiste en la succión de a
 
 ### **Aspiradora**
 
-Corresponde a una aspiradora para auto portátil.
+Corresponde a una aspiradora portátil.
 
 **Especificaciones:**
 * Modelo: Monlovə Wet/Dry Portable Car Vacuum Cleaner
