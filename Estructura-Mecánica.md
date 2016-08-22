@@ -2,7 +2,7 @@ La estructura mecánica del Gripper consta de tres partes: el mecanismo de succi
 
 El funcionamiento mecánico del agarre consiste en la succión de aire por parte de la aspiradora, que está conectada mediante una manguera al globo. De esta forma, se disminuye la presión al interior de este último, comprimiendo el material granular y su volumen, y así toma el objeto deseado.
 
-![hola](http://es.tinypic.com?ref=whzl1u" target="_blank"><http://i65.tinypic.com/whzl1u.jpg)
+![](http://es.tinypic.com/r/whzl1u/9)
 
 ## **1. Mecanismo de succión y plataforma**
 
