@@ -1,6 +1,6 @@
 La estructura mecánica del Gripper consta de tres partes: el mecanismo de succión, provisto por una aspiradora; la estructura de unión entre el brazo KUKA con el Gripper; y finalmente, el mecanismo de agarre, que consiste en un globo que contiene mote en su interior. Estas tres estructuras están montadas sobre el antebrazo del KUKA.
 
-El funcionamiento mecánico del agarre consiste en la succión de aire por parte de la aspiradora, que está conectada mediante una manguera al globo. De esta forma, se disminuye la presión al interior de este último, comprimiendo el material granular y su volumen, y así toma el objeto deseado.
+El funcionamiento mecánico del agarre de un objeto consiste en la succión de aire por parte de la aspiradora, que está conectada mediante una manguera al globo. De esta forma, se disminuye la presión al interior de este último, comprimiendo el material granular y su volumen, y así toma el objeto deseado.
 
 ![](http://i65.tinypic.com/oiul0.jpg)
 
@@ -28,4 +28,6 @@ La pieza conectora que une el brazo KUKA con el globo esta compuesta por un flan
 
 
 ## **3. Mecanismo de agarre**
-El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm.
+El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm. 
+
+Cuando la aspiradora comienza a succionar, el aire dentro del globo viaja por el tubo PVC, la manguera, y luego a la aspiradora, disminuyéndose así la presión dentro del globo. Esto provoca que el globo adquiera mayor dureza y rigidez, lo que permite agarrar el objeto de interés.
