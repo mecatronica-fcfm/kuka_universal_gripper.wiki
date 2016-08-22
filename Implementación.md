@@ -13,3 +13,6 @@ Durante la implementacion, Gripper fue capaz de tomar objetos de dimensiones men
 * Tubo PVC (diámetro 3.5cm)
 
 El máximo peso de agarre registrado es 80g.
+
+Los movimientos del KUKA fueron planificados dentro de una rutina definida, en que las ubicaciones de los objetos están fijos.
+
