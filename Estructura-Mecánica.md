@@ -24,11 +24,11 @@ Esta plataforma consiste en una caja formada por 5 tablas de madera cortadas por
 
 ## **2. Unión entre KUKA y Gripper**
 
-![](http://i65.tinypic.com/2i8jgcz.jpg)
+![Corte transversal de la pieza conectora](http://i65.tinypic.com/2i8jgcz.jpg)
 
 La pieza conectora que une el brazo KUKA con el globo esta compuesta por un flanche soldado a un tubo de 13cm de largo, ambos de acero inoxidable. El flache está unido al brazo KUKA mediante 6 tornillos M6. El tubo de acero posee un orificio circular de 3.5cm de diámetro, por donde pasa un tubo PVC dentro de él, conectado a la manguera de la aspiradora por un lado, y por el otro al globo. En el extremo del tubo PVC que está unido al globo, está pegada una malla de tela fina que cumple la función de filtro de aire, para evitar el escape de mote.
 
-![](http://i66.tinypic.com/aebryf.jpg)
+![Plano del flanche y tubo de acero inoxidable](http://i66.tinypic.com/aebryf.jpg)
 
 ## **3. Mecanismo de agarre**
 El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm. 
