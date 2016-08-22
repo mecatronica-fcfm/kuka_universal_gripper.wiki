@@ -1,3 +1,11 @@
+#Implementación 
+
+
+##Operación
+
+
+##Agarre del Gripper
+
 Durante la implementacion, Gripper fue capaz de tomar objetos de dimensiones menores al diámetro del globo (10.5 cm), y también objetos más grandes, hasta de diámetro 15cm, pero de poco peso y que tuviera alguna región menor de 10.5cm, para agarrarlo desde esa zona. (Ej, puede tomar un vaso de más de 10.5cm, pero lo toma desde el borde.) 
 
 **Objetos que logró tomar:**
