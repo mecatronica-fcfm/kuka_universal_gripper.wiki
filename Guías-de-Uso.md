@@ -1,8 +1,8 @@
-#Instalación
+##Instalación
 
-#Lector de Rutina
+##Lector de Rutina
 
-##Crear una Rutina 
+###Crear una Rutina 
 
-##Ejecutar Rutina 
+###Ejecutar Rutina 
 
