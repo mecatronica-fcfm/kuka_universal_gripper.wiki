@@ -12,4 +12,4 @@ Durante la implementacion, Gripper fue capaz de tomar objetos de dimensiones men
 * Reloj (10cm x 1.5cm)
 * Tubo PVC (diámetro 3.5cm)
 
-El máximo peso que ha podido tomar es 80g.
+El máximo peso de agarre registrado es 80g.
