@@ -7,7 +7,7 @@ Una característica importante del software desarrollado es que el sistema que c
 
 ##Sistema de Control de Gripper:
 
-El sistema de control ocupa el framework Ros,
+El sistema de control ocupa el framework ROS,
 
  ![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i63.tinypic.com/hweeqw.jpg)
 
