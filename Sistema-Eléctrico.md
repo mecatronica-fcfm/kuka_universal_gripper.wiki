@@ -6,3 +6,5 @@
 + Módulo relé 1 canal.
 + Arduino Uno.
 + Fuente de energía 12V.
+
+#Objetivo:
