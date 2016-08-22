@@ -1,6 +1,6 @@
 
 
-##El sistema eléctrico está compuesto por:
+###El sistema eléctrico está compuesto por:
 
 + Aspiradora Portátil 12V
 + Módulo relé 1 canal.
