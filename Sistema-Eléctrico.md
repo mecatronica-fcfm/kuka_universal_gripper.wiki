@@ -7,4 +7,4 @@
 + Arduino Uno.
 + Fuente de energía 12V.
 
-###Objetivo:
+###Función:
