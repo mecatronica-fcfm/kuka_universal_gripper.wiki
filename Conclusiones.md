@@ -2,7 +2,7 @@
 
 La siguiente lista resume los logros más importantes durante el trabajo en este proyecto:
 
-+ Soporte para la aspiradora ajustado a KUKA KR6.
++ Soporte para aspiradora portátil ajustado a KUKA KR6.
 + Sistema de control de prendido y apagado.
 + Pieza conectora adaptada al brazo.
 + Material óptimo para lograr un mayor agarre.
