@@ -18,11 +18,14 @@ Especificaciones:
 * Manguera flexible de largo 1m.
 
 ### **Plataforma**
-La aspiradora está instalada dentro de una plataforma de soporte de madera, la cual está anclada sobre la parte posterior del antebrazo del KUKA. De esta manera, se evitan movimientos innecesarios de la aspiradora al mover el brazo.
+La aspiradora está instalada de forma horizontal dentro de una plataforma de soporte de madera, la cual está anclada sobre la parte posterior del antebrazo del KUKA. De esta manera, se evitan movimientos innecesarios de la aspiradora al mover el brazo.
 
 Esta plataforma consiste en una caja formada por 5 tablas de madera cortadas por una cortadora CNC, y la aspiradora está sujeta en la parte superior por dos cintas de velcro que envuelven toda la caja.
 
 ## **2. Unión entre KUKA y Gripper**
+
+La pieza conectora que une el brazo KUKA con el globo esta compuesta por un flanche soldado a un tubo de 13cm de largo, ambos de acero inoxidable. El tubo de acero posee un orificio circular, por donde pasa un tubo pvc dentro de él, conectado a la manguera de la aspiradora.
+
 
 ## **3. Mecanismo de agarre**
 El globo es un globo piñata, que posee 500 gramos de mote en su interior. Para evitar la sobredeformación del globo, este está contenido dentro de un embudo de plástico, de díametro 10.5cm, y alto 10cm.
