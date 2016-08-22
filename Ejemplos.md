@@ -1,1 +1,1 @@
-asdf
+* [Gripper toma cubo de madera](https://youtu.be/5SYDokvZ3YQ)
