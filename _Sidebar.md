@@ -3,16 +3,16 @@
   + [Objetivos] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki#objetivos)
   + [Información Adicional] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki#informaci%C3%B3n-adicional)
 
-+ Desarrollos
++ [Desarrollo](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Desarrollos)
  + [Estructura Mecánica] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Estructura-Mec%C3%A1nica)
  + [Sistema Eléctrico] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Sistema-El%C3%A9ctrico)
  + [Software] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Software)
 
-+ Resultados
++ [Resultados](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Resultados)
  + [Implementación](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Implementaci%C3%B3n)
  + [Guía de Uso](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gu%C3%ADas-de-Uso)
  + [Ejemplos](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Ejemplos)
 
-+ Conclusiones
++ [Conclusiones](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Conclusiones)
 
 
