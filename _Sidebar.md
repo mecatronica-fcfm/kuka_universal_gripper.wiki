@@ -10,7 +10,7 @@
 
 + Resultados
  + Implementación 
- + Guía de Uso
+ + [Guía de Uso](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gu%C3%ADas-de-Uso)
  + Ejemplos
 
 + Conclusiones
