@@ -11,6 +11,7 @@ El funcionamiento mecánico del agarre de un objeto consiste en la succión de a
 Corresponde a una aspiradora para auto portátil.
 
 Especificaciones:
+* Modelo: Monlovə Wet/Dry Portable Car Vacuum Cleaner
 * Voltaje: 12V
 * Potencia: 96W
 * Masa: 1.2 Kg
