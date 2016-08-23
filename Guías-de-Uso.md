@@ -35,7 +35,9 @@ Correr el lector:
 
 ## Ejecutar Kuka Gripper Shadow 
 
-`roslaunch kuka_driver kuka_driver_launch`
+`roslaunch kuka_driver kuka_driver_launch`   
+
+
 `roslaunch kuka_universal_gripper gripper.launch`
 
 
