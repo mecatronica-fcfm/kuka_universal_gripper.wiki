@@ -12,4 +12,4 @@ El montaje eléctrico se encarga de controlar los tiempos de succión/reposo del
 
 La aspiradora se conecta un relé, que por acción del arduino, administra el paso de corriente desde una fuente de voltaje de 12V hacia la aspiradora, controlando así los periodos de succión del Gripper. (ver esquema)
 
-![](http://i66.tinypic.com/2gwcn55.png)
+![](http://i67.tinypic.com/18jcew.jpg)
