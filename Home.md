@@ -1,8 +1,9 @@
 ## Gripper Universal 
 
-Universal Gripper es un proyecto enmarcado en el curso EI2001-3 "Taller de proyecto: Robótica y Mecatrónica" de la Facultad de Ciencias Físicas y Matemáticas de la Universidad de Chile.
+Gripper Universal es un proyecto enmarcado en el curso EI2001-3 "Taller de proyecto: Robótica y Mecatrónica" de la Facultad de Ciencias Físicas y Matemáticas de la Universidad de Chile.
 
 Consiste en el diseño e implementación de un sistema de agarre universal a un brazo robótico, en este caso, el robot Kuka Kr6 que se encuentra en el laboratorio de Mecátronica del Departamento de Ingeniería Eléctrica de la FCFM. 
+
 
 ## Objetivos 
 
