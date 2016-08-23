@@ -42,7 +42,11 @@ El codigo del lector lo que encontramos en la carpeta scripts de nuestro paquete
 
 ### Kuka Shadow Gripper:
 
-El Kuka Shadow es un programa en el repositorio kuka_kr6 que nos permite mover el robot kuka a través de una sombra, 
+El Kuka Shadow es un programa en el repositorio kuka_kr6 que nos permite mover el robot kuka con cinemática inversa, moviendo un robot "sombra" a la posición que deseamos mover el kuka. Funciona a través de la herramienta rviz de visualización 3D de Ros. 
+
+A este programa se le incorporaron las funcionalidades del gripper, permitiendo que ademas de mover el robot, se pudiese cerrar y abrir el gripper, dando como resultado el programa Kuka Shadow Gripper. 
+
+Codigo: [interactive_gripper.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/interactive_gripper.py)
 
 ![](http://i68.tinypic.com/2d6we15.png)
 
