@@ -33,6 +33,8 @@ Correr el lector:
 
 `"ubicación del paquete"/kuka_universal_gripper/scripts/lector.py`
 
+Y a continuación se debe ingresar el nombre del archivo que contiene la rutina (sin la extensión .txt).
+
 ## Ejecutar Kuka Gripper Shadow 
 
 `roslaunch kuka_driver kuka_driver_launch`   
