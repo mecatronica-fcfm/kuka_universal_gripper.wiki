@@ -2,19 +2,20 @@
 
 La rutina debe ser creada en un archivo de texto (.txt) y debe contener un comando por linea. Los comandos de la rutina son los siguientes: 
 
-+ home: Lleva el kuka al lugar que este definido como su casa.
++ **home**: Lleva el kuka al lugar que este definido como su casa.
 
-+ vel XX : Define la velocidad (XX) que se movera el kuka. El rango de velocidad va desde 1 a 99. 
++ **vel XX** : Define la velocidad (XX) que se movera el kuka. El rango de velocidad va desde 1 a 99. 
 
-+ ptp [a,b,c,d,e,f]: Define los ángulos a los que se debe mover el kuka. Recibe un conjunto de 6 ángulos que deben estar en radianes.
++ **ptp [a,b,c,d,e,f]**: Define los ángulos a los que se debe mover el kuka. Recibe un conjunto de 6 ángulos que deben estar en radianes.
 
-+ open:  Indica que el gripper se abra y suelte un objeto. 
++ **open**:  Indica que el gripper se abra y suelte un objeto. 
 
-+ close: Indica que el gripper se cierre y tome un objeto.
++ **close**: Indica que el gripper se cierre y tome un objeto.
 
-+ sleep XX:  Define un tiempo (XX) que el programa descansa, estos tiempos son necesarios para la correcta ejecución de la rutina.
++ **sleep XX**:  Define un tiempo (XX) que el programa descansa, estos tiempos son necesarios para la correcta ejecución de la rutina.
 
-+ fin: Finaliza la rutina.
++ **fin**: Finaliza la rutina.
++ **#**: Comentar.
 
 ###Ejecutar Rutina 
 
