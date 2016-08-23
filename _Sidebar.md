@@ -10,7 +10,7 @@
  + [Software] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Software)
 
 + [Resultados](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Resultados)
- + [Resultados](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Resultados)
+ + [Agarre del Gripper](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Resultados#agarre-del-gripper)
  + [Guía de Uso](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gu%C3%ADas-de-Uso)
  + [Ejemplos](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gu%C3%ADas-de-Uso#ejemplos)
 
