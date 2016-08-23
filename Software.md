@@ -60,7 +60,7 @@ Programa en Python que permite ejecutar una rutina predefinida, escrita en un ar
 
 Funciona interpretando cada línea de texto de la rutina como un comando hacia el KUKA-Gripper.
 
-El código del lector se encuentra en la carpeta scripts del package kuka_universal_gripper. Y además, se incluye un lector de prueba que permite probar las rutinas de prueba establecidas sin la utilización del robot manipulador:
+También se creó un lector de prueba que permite probar las rutinas sin la utilización del robot manipulador y comprobar posibles errores.
 
 Código lector : [lector.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/lector.py)
 
@@ -69,13 +69,13 @@ Código lector de prueba: [lector_prueba.py](https://github.com/mecatronica-fcfm
 
 ### Kuka Shadow Gripper:
 
-Kuka Shadow es un programa en el repositorio kuka_kr6 que permite mover el robot KUKA con cinemática inversa, moviendo un robot "sombra" a la posición que se desea mover el KUKA. Funciona a través de la herramienta rviz de visualización 3D de ROS. 
+Kuka Interactive es un package en el repositorio kuka_kr6 que nos permite mover el robot kuka con cinemática inversa, moviendo un robot "sombra" a la posición que deseamos mover el kuka. Funciona a través de la herramienta rviz de visualización 3D de Ros. 
 
-A este programa se le incorporaron las funcionalidades del Gripper, permitiendo que además de mover el robot, se pudiese cerrar y abrir el gripper, dando como resultado el programa Kuka Shadow Gripper. 
+A este programa se le incorporaron las funcionalidades del gripper, permitiendo que ademas de mover el robot, se pudiese cerrar y abrir el gripper, dando como resultado el programa Kuka Shadow Gripper. 
 
-Codigo: [interactive_gripper.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/interactive_gripper.py)
+Código Kuka Shadow Gripper : [interactive_gripper.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/interactive_gripper.py)
 
-![](http://i68.tinypic.com/2d6we15.png)
+Package Kuka Interactive : [https://github.com/rorromr/kuka_kr6/tree/master/kuka_interface/src/kuka_interface](https://github.com/rorromr/kuka_kr6/tree/master/kuka_interface/src/kuka_interface)
 
 
 
