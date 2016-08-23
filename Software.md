@@ -1,22 +1,25 @@
 En la presente sección se entrega la información correspondiente al software desarrollado y utilizado en el control del gripper universal, y su uso implementado en el robot kuka kr6.
 
-Una característica importante del software desarrollado es que el sistema que controla la funcionalidad del gripper es independiente a la interfaz que utilizamos para manejar el robot  kuka. Tanto el control del gripper y del robot Kuka usan Ros.
+Una característica importante del software desarrollado es que el sistema que controla la funcionalidad del gripper es independiente a la interfaz que utilizamos para manejar el robot  kuka. Tanto el control del gripper y del robot Kuka están desarrollados en Ros.
 
  El software lo separamos en las siguientes 3 secciones.
 
 ##Sistema de Control de Gripper:
 
-
 ###Funcionalidad: 
-
  ![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i63.tinypic.com/hweeqw.jpg)
 
  
 
 
-###Arduino Gripper
+###Arduino:
+Para poder controlar el apagado 
+
+
 ###Gripper Interface
-*[Funciones]*
+**Funciones:**
+  *
+
   
 
 
@@ -25,7 +28,7 @@ Una característica importante del software desarrollado es que el sistema que c
 
 El control del robot kuka se realiza a través de la interfaz desarrollada en ros que podemos encontrar en el siguiente repositorio [KUKA KR6 with KRC2 controller] (https://github.com/rorromr/kuka_kr6).
 
-De este repositorio nos fue de especial utilidad la interfaz desarrollada en python, la clase KukaCommander que se encuentra en el paquete kuka_driver, la cual nos permite controlar el movimiento del robot kuka y su velocidad de movimiento. 
+De este repositorio nos fue de especial utilidad la interfaz desarrollada en python, la clase KukaCommander que se encuentra en el paquete kuka_driver, la cual nos permite controlar el movimiento del robot kuka y su velocidad de movimiento a través de funciones en python.
 
 
 
@@ -33,12 +36,16 @@ De este repositorio nos fue de especial utilidad la interfaz desarrollada en pyt
 
 ### Lector de Rutinas:
 
-Programa python que nos permite ejecutar una rutina predefinida escrita en un archivo de texto. Este programa funciona utilizando 
+Programa python que nos permite ejecutar una rutina predefinida escrita en un archivo de texto. Este programa funciona utilizando las clases Gripper y KukaCommander, para mover el kuka y manipular el gripper.
 
+Funciona interpretando cada linea de texto de la rutina como un comando hacia el Kuka-Gripper.
 
 El codigo del lector lo que encontramos en la carpeta scripts de nuestro paquete en Ros, además se incluye un lector de prueba que nos sirve para probar nuestras rutinas sin la utilización del robot manipulador:
-[Código lector](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/lector.py)
-[Código lector de prueba](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/lector_prueba.py)
+
+Código lector : [lector.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/lector.py)
+
+Código lector de prueba: [lector_prueba.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/lector_prueba.py)
+
 
 ### Kuka Shadow Gripper:
 
