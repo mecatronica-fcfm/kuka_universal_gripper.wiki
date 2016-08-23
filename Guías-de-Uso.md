@@ -1,4 +1,4 @@
-###Crear una Rutina 
+##Crear una Rutina 
 
 La rutina debe ser creada en un archivo de texto (.txt) y debe contener un comando por linea. Los comandos de la rutina son los siguientes: 
 
@@ -17,7 +17,7 @@ La rutina debe ser creada en un archivo de texto (.txt) y debe contener un coman
 + **fin**: Finaliza la rutina.
 + **#**: Comentar.
 
-###Ejecutar Rutina 
+##Ejecutar Rutina 
 
 Para ejecutar la rutina se debe seguir los siguientes comandos: 
 
@@ -33,6 +33,10 @@ Correr el lector:
 
 `"ubicación del paquete"/kuka_universal_gripper/scripts/lector.py`
 
+## Ejecutar Kuka Gripper Shadow 
+
+`roslaunch kuka_driver kuka_driver_launch`
+`roslaunch kuka_universal_gripper gripper.launch`
 
 
 
