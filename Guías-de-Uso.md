@@ -12,7 +12,7 @@ Lanzar el programa:
 
 La rutina debe ser creada en un archivo de texto (.txt) y debe contener un comando por linea. Los comandos de la rutina son los siguientes: 
 
-+ **home**: Lleva el kuka al lugar que este definido como su casa.
++ **home**: Lleva el kuka al lugar que este definido como su casa( ángulos =[0,0,0,0,0,0]).
 
 + **vel XX** : Define la velocidad (XX) que se movera el kuka. El rango de velocidad va desde 1 a 99. 
 
