@@ -12,10 +12,10 @@ Para establecer comunicación entre el arduino que actua prendiendo o apagando e
 
 ![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i63.tinypic.com/hweeqw.jpg)
 
-Desde el PC Master se crea un nodo de Control del Gripper el cual se encarga de publicar en el topic gripper_cmd el estado del gripper, el nodo Arduino se suscribe a este tópico, y enciende o apaga el relé que controla el gripper, a la vez el nodo Arduino publica en el topic gripper_state un mensaje customizado del tipo [state_msg]() el cual contiene información del tiempo de ejecución del programa y el estado en el que se encuentra el relé. 
+Desde el PC Master se crea un nodo de Control del Gripper el cual se encarga de publicar en el topic **gripper_cmd** el estado del gripper, el nodo Arduino se suscribe a este topic, y enciende o apaga el relé que controla el gripper. El nodo Arduino publica en el topic **gripper_state** un mensaje customizado del tipo [state_msg]() el cual contiene información del tiempo de ejecución del programa y el estado en el que se encuentra el relé. 
 
 ###Arduino:
-Para poder controlar el apagado 
+Para poder utilizar el arduino como un nodo de ros se hace uso de rosserial_arduino
 
 
 ###Gripper Interface
