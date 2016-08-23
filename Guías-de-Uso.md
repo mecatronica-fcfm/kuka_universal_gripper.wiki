@@ -16,7 +16,7 @@ La rutina debe ser creada en un archivo de texto (.txt) y debe contener un coman
 
 + **vel XX** : Define la velocidad (XX) que se movera el kuka. El rango de velocidad va desde 1 a 99. 
 
-+ **ptp [a,b,c,d,e,f]**: Define los ángulos a los que se debe mover el kuka. Recibe un conjunto de 6 ángulos que deben estar en radianes.
++ **ptp [a,b,c,d,e,f]**: Define los ángulos a los que se debe mover el kuka. Recibe un conjunto de 6 ángulos (en radianes).
 
 + **open**:  Indica que el gripper se abra y suelte un objeto. 
 
