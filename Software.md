@@ -1,6 +1,6 @@
 En la presente sección se entrega la información correspondiente al software desarrollado y utilizado en el control del gripper universal, y su uso implementado en el robot kuka kr6.
 
-Una característica importante del software desarrollado es que el sistema que controla la funcionalidad del gripper es independiente a la interfaz que utilizamos para manejar el robot  kuka. Tanto el control del gripper y del robot Kuka están desarrollados en Ros.
+Una característica importante del software desarrollado es que el sistema que controla la funcionalidad del gripper es independiente a la interfaz que utilizamos para manejar el robot  kuka. Tanto el control del gripper y del robot Kuka están desarrollados en Ros y el lenguaje en el que está programado es python. 
 
  El software lo separamos en las siguientes 3 secciones.
 
