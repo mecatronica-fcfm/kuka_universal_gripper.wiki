@@ -48,9 +48,13 @@ Y a continuación se debe ingresar el nombre del archivo que contiene la rutina 
 # Ejemplos: 
 
 * **Manipulación de cubo de madera**
+
 Rutina: [cubo.txt](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/cubo.txt)
+
 Video:  [Gripper toma cubo de madera](https://youtu.be/5SYDokvZ3YQ)
 
 * **Abre Botella** 
+
 Rutina: [botella.txt](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/botella.txt)
+
 Video: [Gripper abre botella](https://youtu.be/y-rZ3yp76BU)
