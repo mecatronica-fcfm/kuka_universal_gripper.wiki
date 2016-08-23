@@ -29,6 +29,10 @@ Conectar el arduino como nodo:
 
 `rosrun rosserial_python serial_node.py /dev/ttyACM0`
 
+Correr el lector: 
+
+`"ubicación del paquete"/kuka_universal_gripper/scripts/lector.py`
+
 
 
 
