@@ -6,7 +6,6 @@ Durante la implementacion, Gripper fue capaz de tomar objetos de dimensiones men
 **Objetos que logró tomar:**
 
 * Lentes
-* Accesorio plástico de la aspiradora (10cm x 3cm)
 * Tapa de termo (diametro 10cm, altura 5cm)
 * Cubo de madera (lado 6cm)
 * Tapa de botella (diámetro 7cm, altura 5cm, 80g)
