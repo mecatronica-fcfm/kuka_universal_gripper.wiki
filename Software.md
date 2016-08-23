@@ -26,7 +26,7 @@ El nodo controlador es el nodo encargado de publicar el mensaje que será leído
 
 Para la creación de este nodo construimos la clase Gripper en Python (usando rospy), la cual crea un objeto publisher y suscriber, el cual se encarga de publicar constantemente con un rate de 10 Hz el mensaje al topic gripper_cmd. Y a la vez se suscribe a gripper_state para recibir e informar el estado del gripper y el tiempo de ejecución del programa.
 
-* ## **Clase Gripper:**   
+### **Clase Gripper:**   
 
 
 
