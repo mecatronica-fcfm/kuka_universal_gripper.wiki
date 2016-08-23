@@ -22,18 +22,20 @@ Codigo:  [GripperArduino.ino](https://github.com/mecatronica-fcfm/kuka_universal
 
 ### Nodo Controlador (Gripper Interface):
 
-El nodo controlador es el nodo encargado de publicar el mensaje que será leído por el arduino, indicando el estado del gripper (cerrado o abierto). Para la creación de este nodo construimos la clase Gripper en Python (usando rospy), 
+El nodo controlador es el nodo encargado de publicar el mensaje que será leído por el arduino, indicando el estado del gripper (cerrado o abierto). 
 
-* **Clase Gripper:** 
+Para la creación de este nodo construimos la clase Gripper en Python (usando rospy), la cual crea un objeto publisher y suscriber, el cual se encarga de publicar constantemente con un rate de 10 Hz el mensaje al topic gripper_cmd.
+
+* ## **Clase Gripper:**    
+**Funciones de la clase Gripper**
   * **Gripper.start():** Inicializa la publicación constante del mensaje en el topic gripper_cmd
   * **Griper.update_state():** La función que se encarga de publicar constantemente el mensaje en el topic gripper_cmd
   * **Gripper.set(Bool):** Función que cambia el mensaje a publicar.
   * **Gripper.open():** Cambia el mensaje a publicar a False (suelta objeto).
   * **Gripper.close():** Cambia el mensaje a publicar a True (agarre de objeto).
   * **Gripper.shutdown():** Detiene la publicación del mensaje.
-  * **Gripper.Callback():** Función para recibir el mensaje desde el arduino, y lo publica con logdebug( state_msg) 
+  * **Gripper.Callback():** Función para recibir el mensaje state_msg desde el arduino, y lo publica con logdebug( state_msg).
 
-  
 Codigo: [gripper_interface.py] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/src/kuka_universal_gripper/gripper_interface.py)
 
 ##2.Control de los movimientos del Kuka KR6:
