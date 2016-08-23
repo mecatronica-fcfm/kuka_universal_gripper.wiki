@@ -12,22 +12,30 @@ Para establecer comunicación entre el arduino que actua prendiendo o apagando e
 
 ![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i63.tinypic.com/hweeqw.jpg)
 
-Desde el PC Master se crea un nodo de Control del Gripper el cual se encarga de publicar en el topic **gripper_cmd** el estado del gripper, el nodo Arduino se suscribe a este topic, y enciende o apaga el relé que controla el gripper. El nodo Arduino publica en el topic **gripper_state** un mensaje customizado del tipo [state_msg]() el cual contiene información del tiempo de ejecución del programa y el estado en el que se encuentra el relé. 
+Desde el PC Master se crea un nodo de Control del Gripper el cual se encarga de publicar en el topic **gripper_cmd** el estado del gripper, el nodo Arduino se suscribe a este topic, y enciende o apaga el relé que controla el gripper, mientras el relé esté encendido el gripper estará agarrando un objeto. El nodo Arduino publica en el topic **gripper_state** un mensaje customizado del tipo [state_msg](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/msg/state_msg.msg) el cual contiene información del tiempo de ejecución del programa y el estado en el que se encuentra el relé. 
 
-###Arduino:
+###Nodo Arduino:
 Para poder utilizar el Arduino Uno como un nodo de ros se hace uso de [rosserial_arduino] (http://wiki.ros.org/rosserial_arduino).
 El arduino funciona como nodo publisher y suscriber. Su principal función es suscribirse al topic gripper_cmd desde donde recibe un Bool que indica la acción que debe ejecutar, al llegar un mensaje True, el arduino encenderá el relé conectado al pin A0, y al llegar un mensaje False lo apagará. Una función secundaría es la de publicar en el topic gripper_state, el estado en el que se encuentra el relé y el tiempo desde que se ejecuta el programa, esto sirve para detectar problemas entre la comunicación del nodo de control y el nodo Arduino. 
 
 Codigo:  [GripperArduino.ino](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/Arduino/GripperArduino.ino)
 
+### Nodo Controlador (Gripper Interface):
 
-###Gripper Interface
-**Funciones:**
-  *
+
+
+* **Objeto Gripper:** 
+
+  * **Gripper.start():** Inicializa la publicación constante del mensaje en el topic gripper_cmd
+  * **Griper.update_state():** La función que se encarga de publicar constantemente el mensaje en el topic gripper_cmd
+  * **Gripper.set(Bool):** Función que cambia el mensaje a publicar.
+  * **Gripper.open():** Cambia el mensaje a publicar a False (suelta objeto).
+  * **Gripper.close():** Cambia el mensaje a publicar a True (agarre de objeto).
+  * **Gripper.shutdown():** Detiene la publicación del mensaje.
+  * **Gripper.Callback():** Función para recibir el mensaje desde el arduino, y lo publica con logdebug( state_msg) 
 
   
-
-
+Codigo: [gripper_interface.py] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/src/kuka_universal_gripper/gripper_interface.py)
 
 ##2.Control de los movimientos del Kuka KR6:
 
@@ -61,11 +69,6 @@ A este programa se le incorporaron las funcionalidades del gripper, permitiendo 
 Codigo: [interactive_gripper.py](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/interactive_gripper.py)
 
 ![](http://i68.tinypic.com/2d6we15.png)
-
-
-
-
-
 
 
 
