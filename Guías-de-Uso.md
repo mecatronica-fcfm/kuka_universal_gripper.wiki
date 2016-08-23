@@ -1,8 +1,33 @@
-##Instalación
-
-##Lector de Rutina
-
 ###Crear una Rutina 
 
+La rutina debe ser creada en un archivo de texto (.txt) y debe contener un comando por linea. Los comandos de la rutina son los siguientes: 
+
++ home: Lleva el kuka al lugar que este definido como su casa.
+
++ vel XX : Define la velocidad (XX) que se movera el kuka. El rango de velocidad va desde 1 a 99. 
+
++ ptp [a,b,c,d,e,f]: Define los ángulos a los que se debe mover el kuka. Recibe un conjunto de 6 ángulos que deben estar en radianes.
+
++ open:  Indica que el gripper se abra y suelte un objeto. 
+
++ close: Indica que el gripper se cierre y tome un objeto.
+
++ sleep XX:  Define un tiempo (XX) que el programa descansa, estos tiempos son necesarios para la correcta ejecución de la rutina.
+
++ fin: Finaliza la rutina.
+
 ###Ejecutar Rutina 
+
+Para ejecutar la rutina se debe seguir los siguientes comandos: 
+
+Lanzar y conectar el robot Kuka: 
+
+`roslaunch kuka_driver kuka_driver_launch`
+
+Conectar el arduino como nodo: 
+
+`rosrun rosserial_python serial_node.py /dev/ttyACM0`
+
+
+
 
