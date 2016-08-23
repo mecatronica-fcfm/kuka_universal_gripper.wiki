@@ -1,8 +1,3 @@
-##Implementación 
-
-
-##Operación
-
 
 ##Agarre del Gripper
 
