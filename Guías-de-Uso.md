@@ -1,6 +1,6 @@
 ## Ejecutar Kuka Gripper Shadow 
 
-Lanzar y conectar el robot Kuka: 
+Lanzar y conectar el programa para controlar el robot Kuka: 
 
 `roslaunch kuka_driver kuka_driver_launch`   
 
@@ -38,6 +38,8 @@ Lanzar y conectar el robot Kuka:
 Conectar el arduino como nodo: 
 
 `rosrun rosserial_python serial_node.py /dev/ttyACM0`
+
+En ttyACM0 corresponde el puerto donde se conecta el Arduino.
 
 Correr el lector: 
 
