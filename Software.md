@@ -4,13 +4,15 @@ Una característica importante del software desarrollado es que el sistema que c
 
  El software lo separamos en las siguientes 3 secciones.
 
-##Sistema de Control de Gripper:
+##1.Sistema de Funcionamiento del Gripper:
 
 ###Funcionalidad: 
- ![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i63.tinypic.com/hweeqw.jpg)
 
- 
+Para establecer comunicación entre el arduino que actua prendiendo o apagando el gripper y el Pc Master con que deseamos manipular el Gripper se hace uso de Ros. Se establecen ambos como Nodos que se envian mensajes entre ellos, como indicamos en el siguiente diagrama.
 
+![Gráfico de conexión entre nodos y tópicos de ROS involucrados](http://i63.tinypic.com/hweeqw.jpg)
+
+Desde el PC Master se crea un nodo de Control del Gripper el cual se encarga de publicar en el topic gripper_cmd el estado del gripper, el nodo Arduino se suscribe a este tópico, y enciende o apaga el relé que controla el gripper, a la vez el nodo Arduino publica en el topic gripper_state un mensaje customizado del tipo [state_msg]() el cual contiene información del tiempo de ejecución del programa y el estado en el que se encuentra el relé. 
 
 ###Arduino:
 Para poder controlar el apagado 
@@ -24,7 +26,7 @@ Para poder controlar el apagado
 
 
 
-##Control de los movimientos del Kuka KR6:
+##2.Control de los movimientos del Kuka KR6:
 
 El control del robot kuka se realiza a través de la interfaz desarrollada en ros que podemos encontrar en el siguiente repositorio [KUKA KR6 with KRC2 controller] (https://github.com/rorromr/kuka_kr6).
 
@@ -32,7 +34,7 @@ De este repositorio nos fue de especial utilidad la interfaz desarrollada en pyt
 
 
 
-##Programas Usuario: 
+##3.Programas Usuario: 
 
 ### Lector de Rutinas:
 
