@@ -22,10 +22,9 @@ Codigo:  [GripperArduino.ino](https://github.com/mecatronica-fcfm/kuka_universal
 
 ### Nodo Controlador (Gripper Interface):
 
+El nodo controlador es el nodo encargado de publicar el mensaje que será leído por el arduino, indicando el estado del gripper (cerrado o abierto). Para la creación de este nodo construimos la clase Gripper en Python (usando rospy), 
 
-
-* **Objeto Gripper:** 
-
+* **Clase Gripper:** 
   * **Gripper.start():** Inicializa la publicación constante del mensaje en el topic gripper_cmd
   * **Griper.update_state():** La función que se encarga de publicar constantemente el mensaje en el topic gripper_cmd
   * **Gripper.set(Bool):** Función que cambia el mensaje a publicar.
