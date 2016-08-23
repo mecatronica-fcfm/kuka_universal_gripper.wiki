@@ -40,5 +40,7 @@ Correr el lector:
 
 `roslaunch kuka_universal_gripper gripper.launch`
 
+# Ejemplos: 
 
-
+* [Gripper toma cubo de madera](https://youtu.be/5SYDokvZ3YQ)
+* [Gripper abre botella](https://youtu.be/y-rZ3yp76BU)
