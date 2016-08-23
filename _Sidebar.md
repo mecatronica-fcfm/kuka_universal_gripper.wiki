@@ -1,5 +1,5 @@
-+ [Home](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gripper-Universal)
-  + [Gripper Universal] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gripper-Universal#introducci%C3%B3n)
++ [Gripper Universal](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gripper-Universal)
+  + [Introducción] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gripper-Universal#introducci%C3%B3n)
   + [Objetivos] (https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Gripper-Universal#objetivos)
 
 + [Desarrollo](https://github.com/mecatronica-fcfm/kuka_universal_gripper/wiki/Desarrollos)
