@@ -1,3 +1,13 @@
+## Ejecutar Kuka Gripper Shadow 
+
+Lanzar y conectar el robot Kuka: 
+
+`roslaunch kuka_driver kuka_driver_launch`   
+
+Lanzar el programa:
+
+`roslaunch kuka_universal_gripper gripper.launch`
+
 ##Crear una Rutina 
 
 La rutina debe ser creada en un archivo de texto (.txt) y debe contener un comando por linea. Los comandos de la rutina son los siguientes: 
@@ -35,14 +45,12 @@ Correr el lector:
 
 Y a continuación se debe ingresar el nombre del archivo que contiene la rutina (sin la extensión .txt).
 
-## Ejecutar Kuka Gripper Shadow 
-
-`roslaunch kuka_driver kuka_driver_launch`   
-
-
-`roslaunch kuka_universal_gripper gripper.launch`
-
 # Ejemplos: 
 
-* [Gripper toma cubo de madera](https://youtu.be/5SYDokvZ3YQ)
-* [Gripper abre botella](https://youtu.be/y-rZ3yp76BU)
+* **Manipulación de cubo de madera**
+Rutina: [cubo.txt](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/cubo.txt)
+Video:  [Gripper toma cubo de madera](https://youtu.be/5SYDokvZ3YQ)
+
+* **Abre Botella** 
+Rutina: [botella.txt](https://github.com/mecatronica-fcfm/kuka_universal_gripper/blob/master/scripts/botella.txt)
+Video: [Gripper abre botella](https://youtu.be/y-rZ3yp76BU)
