@@ -25,7 +25,7 @@ La rutina debe ser creada en un archivo de texto (.txt) y debe contener un coman
 + **sleep XX**:  Define un tiempo (XX) que el programa descansa, estos tiempos son necesarios para la correcta ejecución de la rutina.
 
 + **fin**: Finaliza la rutina.
-+ **#**: Comentar.
++ **#**: Comentar una linea.
 
 ##Ejecutar Rutina 
 
